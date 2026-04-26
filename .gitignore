@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.local
+artifacts/
+apps/*/dist
+packages/*/dist
+**/*.tsbuildinfo
+**/*.js
+**/*.js.map
+*.log
+data/*.db
+data/*.db-*
+coverage
+.DS_Store

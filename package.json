@@ -1,0 +1,19 @@
+{
+  "name": "joey-panel",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.9.0",
+  "scripts": {
+    "dev": "pnpm --filter @joey-panel/shared build && concurrently -k -n shared,server,web \"pnpm --filter @joey-panel/shared dev\" \"pnpm --filter @joey-panel/server dev\" \"pnpm --filter @joey-panel/web dev\"",
+    "build": "pnpm --filter @joey-panel/shared build && pnpm --filter @joey-panel/server build && pnpm --filter @joey-panel/web build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm --filter @joey-panel/shared build && pnpm -r --if-present typecheck",
+    "init-admin": "pnpm --filter @joey-panel/server exec tsx src/cli/init-admin.ts",
+    "doctor": "pnpm --filter @joey-panel/server exec tsx src/cli/doctor.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}

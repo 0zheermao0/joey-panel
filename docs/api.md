@@ -1,0 +1,25 @@
+# API 概览
+
+- `GET /api/health`
+- `GET /api/auth/me`
+- `POST /api/auth/setup`
+- `POST /api/auth/login`
+- `POST /api/auth/logout`
+- `POST /api/auth/password`
+- `GET /api/overview`
+- `GET /api/docker/containers`
+- `GET /api/docker/containers/:name`
+- `GET /api/docker/containers/:name/logs?tail=200`
+- `POST /api/docker/containers/:name/actions/start|stop|restart`
+- `GET /api/services?scope=merged`
+- `GET /api/services/:name/logs?tail=200`
+- `POST /api/services/:name/actions/restart`
+- `GET /api/settings/watched-services`
+- `POST /api/settings/watched-services`
+- `DELETE /api/settings/watched-services/:name`
+- `GET /api/settings/shortcuts`
+- `POST /api/settings/shortcuts`
+- `PUT /api/settings/shortcuts/:id`
+- `DELETE /api/settings/shortcuts/:id`
+- `GET /api/settings/runtime-capabilities`
+- `GET /api/diagnostics`
